@@ -1,0 +1,12 @@
+{
+  "name": "aave-sim-js",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/demo.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4"
+  }
+}
